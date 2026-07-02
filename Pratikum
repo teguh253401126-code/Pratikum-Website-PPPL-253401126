@@ -1,0 +1,111 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1"> Photography - Professional</span>
+  </div>
+</nav>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
+<div class="d-flex align-items-center gap-2">
+  <img src="Profil website.jpeg" class="rounded-circle" style="width:50px;height:50px;object-fit:cover;" alt="Foto">
+  
+  <div class=" gap-2">
+    <h6 class="mb-0 fw-bold">Teguh Dwi Nugroho</h6>
+    <small class="text-success">Available for work</small>
+        <small class="text-muted" style="cursor:pointer;">Follow</small>
+      </div>
+    </div>
+  </div><style>
+  .page-wrapper {
+    background-color: #fff;
+    max-width: 1400px;
+    margin: 40px auto;
+  }
+  .brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+  }
+  .nav-link-custom {
+    color: #111;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .subtitle-eyebrow {
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    color: #999;
+  }
+  .display-title {
+    font-weight: 800;
+    font-size: 4.5rem;
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+  .hero-desc {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    color: #010000;
+    max-width: 320px;
+  }
+  .quote-text {
+    font-style: italic;
+    font-size: 1.1rem;
+  }
+  .gallery-number {
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .gallery-img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-wrapper py-4 px-5">
+  <div class="row align-items-start py-5">
+    <div class="col-md-7">
+      <h1 class="display-title">VISUAL<br>STORYTELLING</h1>
+      <p class="hero-desc mt-4">
+        TO IMMORTALIZE, ENCAPSULATE MOMENTS AND PRESERVE THEM FOREVER.
+        TO SHOW THE BEAUTY AND UNIQUENESS OF THINGS, EVENTS THAT WE PASS BY
+        UNAWARE ON A DAILY BASIS - THIS IS THE GOAL OF MY PHOTOGRAPHY.
+      </p>
+    </div>
+    <div class="col-md-5 text-md-end">
+    </div>
+  </div>
+  <div class="row g-4 pt-3">
+    <div class="col-md-4">
+      <div class="d-flex justify-content-end mb-2">
+      </div>
+      <img src="hasil2.jpeg" class="gallery-img" alt="Gallery 1">
+    </div>
+    <div class="col-md-4">
+      <div class="d-flex justify-content-end mb-2">
+        <span class="gallery-number"></span>
+      </div>
+      <img src="Hasil1.jpeg" class="gallery-img" alt="Gallery 2">
+    </div>
+    <div class="col-md-4">
+      <div class="d-flex justify-content-end mb-2">
+        <span class="gallery-number"></span>
+      </div>
+      <img src="hasil3.jpeg
+      " class="gallery-img" alt="Gallery 3">
+    </div>
+  </div>>
+</html>
